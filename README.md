@@ -148,4 +148,4 @@ Este projeto está licenciado sob a licença **CC0-1.0**. Consulte o arquivo [LI
 
 ## 👤 Autor
 
-Desenvolvido por [Jamenson Araujo](https://github.com/jamenson-araujo).
+Desenvolvido por [Italo Santana](https://github.com/santana-061).
