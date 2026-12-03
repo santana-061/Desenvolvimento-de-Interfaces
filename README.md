@@ -94,7 +94,7 @@ Não é necessário instalar dependências ou configurar um servidor.
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/santana-061/desenvolvimento-interface-ADS.git
+git clone https://github.com/santana-061/desenvolvimento-de-interface.git
 ```
 
 2. Acesse o diretório:
